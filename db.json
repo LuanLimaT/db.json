@@ -1,0 +1,22 @@
+{
+  "contatos": [
+    {
+      "nome": "Maria da Silva",
+      "telefone": "+55 63 99999-1234",
+      "email": "maria.silva@email.com",
+      "fotoUri": ""
+    },
+    {
+      "nome": "João Pereira",
+      "telefone": "+55 63 98888-5678",
+      "email": "joao.pereira@email.com",
+      "fotoUri": ""
+    },
+    {
+      "nome": "Carla Souza",
+      "telefone": "+55 63 97777-3456",
+      "email": "carla.souza@email.com",
+      "fotoUri": ""
+    }
+  ]
+}
